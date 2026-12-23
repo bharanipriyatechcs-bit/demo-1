@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="en" data-bs-theme="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>About · SkillSetu</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"><link href="css/style.css" rel="stylesheet"></head><body>
+<main><div class="page-head"><div class="container"><span class="eyebrow">Our story</span><h1>About <span class="grad-text">SkillSetu</span></h1></div></div>
+<section class="container"><div class="row g-5 align-items-center"><div class="col-lg-6 reveal"><h2>A bridge between <span class="grad-text">neighbours</span></h2>
+<p class="meta">“Setu” means bridge. We replace scattered WhatsApp forwards with a clean, searchable, trustworthy board so every local talent gets discovered.</p>
+<ul class="meta"><li>Free for every skilled person</li><li>No middlemen, direct contact</li><li>Ratings that build trust</li></ul></div>
+<div class="col-lg-6 reveal"><div class="row g-3"><div class="col-6"><div class="cat-tile" style="height:260px"></div></div><div class="col-6 pt-4"><div class="cat-tile" style="height:260px"></div></div></div></div></div></section>
+<section class="container"><div class="row g-4"><div class="col-md-4 reveal"><div class="glass p-4 h-100"><h4>🎯 Mission</h4><p class="meta">Make every local skill visible and every neighbour a customer.</p></div></div>
+<div class="col-md-4 reveal"><div class="glass p-4 h-100"><h4>🤝 Trust</h4><p class="meta">Honest ratings, clear contact details, no hidden fees.</p></div></div>
+<div class="col-md-4 reveal"><div class="glass p-4 h-100"><h4>🌱 Growth</h4><p class="meta">Helping students and home-makers earn independently.</p></div></div></div></section>
+<section class="container"><div class="row g-5"><div class="col-lg-6"><h2 class="mb-4">Frequently <span class="grad-text">asked</span></h2><div class="accordion" id="ac"></div></div>
+<div class="col-lg-6"><h2 class="mb-4">Get in <span class="grad-text">touch</span></h2><form id="cf" class="glass p-4" novalidate><input id="cn" class="form-control mb-3" placeholder="Your name" aria-label="Name" required><input id="ce" type="email" class="form-control mb-3" placeholder="Email" aria-label="Email" required><textarea id="cm" rows="4" class="form-control mb-3" placeholder="Message" aria-label="Message" required></textarea><button class="btn btn-grad">Send message</button> <a href="messages.html" class="btn btn-ghost">View sent messages</a></form></div></div></section></main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="https://cdn.jsdelivr.net/npm/axios@1.7.2/dist/axios.min.js"></script><script src="js/app.js"></script>
+<script>
+layout('about.html');
+const q=[['Is it free to list my skill?','Yes, listing is completely free.'],['How do customers contact me?','Via the call and WhatsApp buttons using the number you provide.'],['Can I delete my listing?','Yes — open your listing from Browse Skills and tap the delete icon.'],['Is my data stored safely?','This demo stores data in a local json-server file (db.json).']];
+document.getElementById('ac').innerHTML=q.map((x,i)=>`<div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button ${i?'collapsed':''}" data-bs-toggle="collapse" data-bs-target="#q${i}">${x[0]}</button></h3><div id="q${i}" class="accordion-collapse collapse ${i?'':'show'}" data-bs-parent="#ac"><div class="accordion-body meta">${x[1]}</div></div></div>`).join('');
+document.querySelectorAll('.cat-tile').forEach((t,i)=>t.innerHTML=imgTag(i?'Tailoring':'Creative',50+i,'w-100 h-100','SkillSetu community'));
+document.getElementById('cf').addEventListener('submit',async e=>{e.preventDefault();const d={name:cn.value.trim(),email:ce.value.trim(),message:cm.value.trim(),createdAt:new Date().toISOString()};
+if(!d.name||!/^\S+@\S+\.\S+$/.test(d.email)||d.message.length<5){toast('Please fill all fields correctly',true);return}
+try{await api.post('/messages',d);toast('Thanks! We will reply soon.');e.target.reset()}catch{toast('Could not send. Run npm start (json-server) first.',true)}});
+</script></body></html>

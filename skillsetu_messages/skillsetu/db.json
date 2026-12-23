@@ -1,0 +1,1733 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Tutoring",
+      "icon": "📚"
+    },
+    {
+      "id": 2,
+      "name": "Tailoring",
+      "icon": "🧵"
+    },
+    {
+      "id": 3,
+      "name": "Repairs",
+      "icon": "🔧"
+    },
+    {
+      "id": 4,
+      "name": "Creative",
+      "icon": "🎨"
+    },
+    {
+      "id": 5,
+      "name": "Cooking",
+      "icon": "🍳"
+    },
+    {
+      "id": 6,
+      "name": "Fitness",
+      "icon": "🏋️"
+    },
+    {
+      "id": 7,
+      "name": "Music",
+      "icon": "🎵"
+    },
+    {
+      "id": 8,
+      "name": "Gardening",
+      "icon": "🌿"
+    },
+    {
+      "id": 9,
+      "name": "Other",
+      "icon": "✨"
+    }
+  ],
+  "skills": [
+    {
+      "id": 1,
+      "name": "Priya Sharma",
+      "category": "Tutoring",
+      "title": "Maths & Science Tutor (Class 6-12)",
+      "description": "Concept-based teaching with weekly tests, doubt-clearing sessions and exam strategies.",
+      "availability": "Mon-Fri, 5-8 PM",
+      "location": "Anna Nagar, Chennai",
+      "contact": "9876543210",
+      "rating": 4.9,
+      "featured": true,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "gender": "f",
+      "avatar": 47,
+      "sample": true,
+      "photos": [
+        "photo-1503676260728-1c00da094a0b",
+        "photo-1522202176988-66273c2fd55f"
+      ],
+      "image": "",
+      "startDate": "2026-12-15",
+      "endDate": "2027-03-28",
+      "experience": 10,
+      "about": "Concept-based teaching with weekly tests, doubt-clearing sessions and exam strategies. With 10+ years of experience and 77+ happy clients around Anna Nagar, Priya focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Weekly tests and progress reports",
+        "Doubt-clearing sessions after class",
+        "Exam strategies and time management",
+        "Personalised study plan"
+      ],
+      "reviews": [
+        {
+          "name": "Karthik S.",
+          "rating": 5,
+          "text": "Patient teacher and very clear explanations.",
+          "date": "2026-11-04"
+        },
+        {
+          "name": "Lavanya M.",
+          "rating": 5,
+          "text": "Practice tests really boosted my confidence.",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Mohan B.",
+          "rating": 4,
+          "text": "Affordable and result-oriented.",
+          "date": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Lakshmi Devi",
+      "category": "Tailoring",
+      "title": "Custom Blouse & Boutique Stitching",
+      "description": "Perfect-fit blouses, kurtis and bridal wear with embroidery and 3-day express delivery.",
+      "availability": "Mon-Sat, 10 AM-6 PM",
+      "location": "T. Nagar, Chennai",
+      "contact": "9845012345",
+      "rating": 4.8,
+      "featured": true,
+      "createdAt": "2026-12-02T10:00:00Z",
+      "gender": "f",
+      "avatar": 32,
+      "sample": true,
+      "photos": [
+        "photo-1558769132-cb1aea458c5e",
+        "photo-1452860606245-08befc0ff44b"
+      ],
+      "image": "",
+      "startDate": "2026-12-16",
+      "endDate": "2027-04-11",
+      "experience": 7,
+      "about": "Perfect-fit blouses, kurtis and bridal wear with embroidery and 3-day express delivery. With 7+ years of experience and 114+ happy clients around T. Nagar, Lakshmi focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Fabric selection guidance",
+        "Trial fitting before final finish",
+        "Free minor alterations within 7 days",
+        "Express delivery on request"
+      ],
+      "reviews": [
+        {
+          "name": "Meera P.",
+          "rating": 5,
+          "text": "The embroidery work was beautiful.",
+          "date": "2026-11-07"
+        },
+        {
+          "name": "Rahul D.",
+          "rating": 4,
+          "text": "Great value for money.",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "Ananya R.",
+          "rating": 5,
+          "text": "Perfect fit and neat finishing!",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Ravi Kumar",
+      "category": "Repairs",
+      "title": "Home Appliance & Electronics Repair",
+      "description": "AC, fridge, washing machine and TV repair at your doorstep with 30-day warranty.",
+      "availability": "Daily, 9 AM-7 PM",
+      "location": "Velachery, Chennai",
+      "contact": "9790011223",
+      "rating": 4.7,
+      "featured": true,
+      "createdAt": "2026-12-03T10:00:00Z",
+      "gender": "m",
+      "avatar": 52,
+      "sample": true,
+      "photos": [
+        "photo-1530124566582-a618bc2615dc",
+        "photo-1621905251189-08b45d6a269e"
+      ],
+      "image": "",
+      "startDate": "2026-12-17",
+      "endDate": "2027-04-25",
+      "experience": 4,
+      "about": "AC, fridge, washing machine and TV repair at your doorstep with 30-day warranty. With 4+ years of experience and 151+ happy clients around Velachery, Ravi focuses on friendly, reliable and affordable service.",
+      "content": [
+        "30-day service warranty",
+        "Same-day visit in your area",
+        "Safe, clean and tidy workmanship",
+        "Free on-site diagnosis"
+      ],
+      "reviews": [
+        {
+          "name": "Faizal A.",
+          "rating": 4,
+          "text": "Solved a problem others couldn't.",
+          "date": "2026-11-10"
+        },
+        {
+          "name": "Pooja N.",
+          "rating": 5,
+          "text": "Very professional and friendly.",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Karthik S.",
+          "rating": 5,
+          "text": "Honest pricing, no surprises.",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Aisha Khan",
+      "category": "Creative",
+      "title": "Logo, Poster & Social Media Design",
+      "description": "Modern branding kits, posters and reels covers for small businesses and events.",
+      "availability": "Flexible, online",
+      "location": "Adyar, Chennai",
+      "contact": "9944556677",
+      "rating": 4.9,
+      "featured": true,
+      "createdAt": "2026-12-04T10:00:00Z",
+      "gender": "f",
+      "avatar": 68,
+      "sample": true,
+      "photos": [
+        "photo-1513364776144-60967b0f800f",
+        "photo-1561070791-2526d30994b5"
+      ],
+      "image": "",
+      "startDate": "2026-12-18",
+      "endDate": "2027-05-09",
+      "experience": 11,
+      "about": "Modern branding kits, posters and reels covers for small businesses and events. With 11+ years of experience and 188+ happy clients around Adyar, Aisha focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Commercial-use licence included",
+        "Tips to maintain your brand style",
+        "Discovery call to understand your idea",
+        "2 free revisions included"
+      ],
+      "reviews": [
+        {
+          "name": "Sneha V.",
+          "rating": 5,
+          "text": "Worth every rupee.",
+          "date": "2026-11-13"
+        },
+        {
+          "name": "Vignesh T.",
+          "rating": 5,
+          "text": "Exceeded my expectations, loved the result!",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Meera P.",
+          "rating": 4,
+          "text": "Creative ideas that suited my brand.",
+          "date": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Meena Iyer",
+      "category": "Cooking",
+      "title": "Home-Style Catering & Cooking Classes",
+      "description": "Authentic South Indian meals for 10-100 guests plus weekend hands-on classes.",
+      "availability": "Sat-Sun, 9 AM-4 PM",
+      "location": "Mylapore, Chennai",
+      "contact": "9884433221",
+      "rating": 4.8,
+      "featured": false,
+      "createdAt": "2026-12-05T10:00:00Z",
+      "gender": "f",
+      "avatar": 63,
+      "sample": true,
+      "photos": [
+        "photo-1556910103-1c02745aae4d",
+        "photo-1466637574441-749b8f19452f"
+      ],
+      "image": "",
+      "startDate": "2026-12-19",
+      "endDate": "2027-05-23",
+      "experience": 8,
+      "about": "Authentic South Indian meals for 10-100 guests plus weekend hands-on classes. With 8+ years of experience and 225+ happy clients around Mylapore, Meena focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Doorstep delivery within the area",
+        "Fresh ingredients, no artificial colours",
+        "Menu customised to your taste and budget",
+        "Hygienic preparation and packing"
+      ],
+      "reviews": [
+        {
+          "name": "Arvind K.",
+          "rating": 5,
+          "text": "The recipe class was fun and easy.",
+          "date": "2026-11-16"
+        },
+        {
+          "name": "Zoya H.",
+          "rating": 4,
+          "text": "Hygienic and perfectly packed.",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "Faizal A.",
+          "rating": 5,
+          "text": "Handled our function smoothly.",
+          "date": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Arjun Das",
+      "category": "Fitness",
+      "title": "Personal Yoga & Fitness Coach",
+      "description": "Beginner-friendly yoga, mobility and weight-loss programs at home or the park.",
+      "availability": "Daily, 6-8 AM",
+      "location": "Besant Nagar, Chennai",
+      "contact": "9500123456",
+      "rating": 4.6,
+      "featured": false,
+      "createdAt": "2026-12-06T10:00:00Z",
+      "gender": "m",
+      "avatar": 41,
+      "sample": true,
+      "photos": [
+        "photo-1544367567-0f2fcb009e0b",
+        "photo-1517836357463-d25dfeac3438"
+      ],
+      "image": "",
+      "startDate": "2026-12-20",
+      "endDate": "2027-06-06",
+      "experience": 5,
+      "about": "Beginner-friendly yoga, mobility and weight-loss programs at home or the park. With 5+ years of experience and 262+ happy clients around Besant Nagar, Arjun focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Fitness assessment on day one",
+        "Customised workout and diet plan",
+        "Small groups for personal attention",
+        "Weekly progress tracking"
+      ],
+      "reviews": [
+        {
+          "name": "Lavanya M.",
+          "rating": 4,
+          "text": "Lost 6 kg in three months with great guidance.",
+          "date": "2026-11-19"
+        },
+        {
+          "name": "Mohan B.",
+          "rating": 5,
+          "text": "Sessions are fun and well planned.",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Sneha V.",
+          "rating": 5,
+          "text": "My kids enjoy every class.",
+          "date": "2026-11-02"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Karthik Raja",
+      "category": "Music",
+      "title": "Guitar & Keyboard Lessons",
+      "description": "Learn songs from day one. Trinity-grade preparation and kids' batches available.",
+      "availability": "Tue-Sun, 4-9 PM",
+      "location": "Porur, Chennai",
+      "contact": "9677889900",
+      "rating": 4.7,
+      "featured": false,
+      "createdAt": "2026-12-07T10:00:00Z",
+      "gender": "m",
+      "avatar": 27,
+      "sample": true,
+      "photos": [
+        "photo-1511379938547-c1f69419868d",
+        "photo-1510915361894-db8b60106cb1"
+      ],
+      "image": "",
+      "startDate": "2026-12-21",
+      "endDate": "2027-06-20",
+      "experience": 12,
+      "about": "Learn songs from day one. Trinity-grade preparation and kids' batches available. With 12+ years of experience and 299+ happy clients around Porur, Karthik focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Learn songs you love from week one",
+        "Practice plans and recorded lessons",
+        "Preparation for grade exams and stage shows",
+        "Free trial class for new students"
+      ],
+      "reviews": [
+        {
+          "name": "Rahul D.",
+          "rating": 5,
+          "text": "Teaches with a lot of patience.",
+          "date": "2026-11-22"
+        },
+        {
+          "name": "Ananya R.",
+          "rating": 5,
+          "text": "My son cleared his grade exam with distinction.",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Arvind K.",
+          "rating": 4,
+          "text": "Flexible timings and a friendly approach.",
+          "date": "2026-11-05"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Sunita Rao",
+      "category": "Gardening",
+      "title": "Terrace Garden Setup & Care",
+      "description": "Organic terrace gardens, plant care plans and vertical garden installation.",
+      "availability": "Mon-Sat, 7 AM-12 PM",
+      "location": "Kodambakkam, Chennai",
+      "contact": "9710099887",
+      "rating": 4.5,
+      "featured": false,
+      "createdAt": "2026-12-08T10:00:00Z",
+      "gender": "f",
+      "avatar": 12,
+      "sample": true,
+      "photos": [
+        "photo-1416879595882-3373a0480b5b",
+        "photo-1585320806297-9794b3e4eeae"
+      ],
+      "image": "",
+      "startDate": "2026-12-22",
+      "endDate": "2027-07-04",
+      "experience": 9,
+      "about": "Organic terrace gardens, plant care plans and vertical garden installation. With 9+ years of experience and 76+ happy clients around Kodambakkam, Sunita focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Organic compost and pest control tips",
+        "Monthly care schedule",
+        "Installation of pots, grow-bags and drip lines",
+        "Follow-up visits and support"
+      ],
+      "reviews": [
+        {
+          "name": "Pooja N.",
+          "rating": 5,
+          "text": "Plants are thriving months later.",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "Karthik S.",
+          "rating": 4,
+          "text": "Gave useful tips for plant care.",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Lavanya M.",
+          "rating": 5,
+          "text": "Our terrace looks like a green paradise now.",
+          "date": "2026-11-08"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Rahul Menon",
+      "category": "Tutoring",
+      "title": "Spoken English & IELTS Coaching",
+      "description": "Fluency-focused classes, mock tests and personal feedback for IELTS and interviews.",
+      "availability": "Mon-Sat, 6-9 PM",
+      "location": "Adyar, Chennai",
+      "contact": "9841122334",
+      "rating": 4.8,
+      "featured": false,
+      "createdAt": "2026-12-10T10:00:00Z",
+      "gender": "m",
+      "avatar": 32,
+      "sample": true,
+      "photos": [
+        "photo-1522202176988-66273c2fd55f",
+        "photo-1427504494785-3a9ca7044f45"
+      ],
+      "image": "",
+      "startDate": "2026-12-23",
+      "endDate": "2027-07-18",
+      "experience": 6,
+      "about": "Fluency-focused classes, mock tests and personal feedback for IELTS and interviews. With 6+ years of experience and 113+ happy clients around Adyar, Rahul focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Exam strategies and time management",
+        "Personalised study plan",
+        "Printed notes and practice sheets",
+        "Concept-first lessons with real-life examples"
+      ],
+      "reviews": [
+        {
+          "name": "Vignesh T.",
+          "rating": 4,
+          "text": "Practice tests really boosted my confidence.",
+          "date": "2026-11-01"
+        },
+        {
+          "name": "Meera P.",
+          "rating": 5,
+          "text": "Affordable and result-oriented.",
+          "date": "2026-12-06"
+        },
+        {
+          "name": "Rahul D.",
+          "rating": 5,
+          "text": "Patient teacher and very clear explanations.",
+          "date": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Divya Nair",
+      "category": "Tutoring",
+      "title": "Coding for Kids (Python & Scratch)",
+      "description": "Fun project-based coding lessons for ages 8-15 with weekly demos.",
+      "availability": "Sat-Sun, 10 AM-1 PM",
+      "location": "Guindy, Chennai",
+      "contact": "9962233445",
+      "rating": 4.9,
+      "featured": false,
+      "createdAt": "2026-12-11T10:00:00Z",
+      "gender": "f",
+      "avatar": 44,
+      "sample": true,
+      "photos": [
+        "photo-1427504494785-3a9ca7044f45",
+        "photo-1434030216411-0b793f4b4173"
+      ],
+      "image": "",
+      "startDate": "2026-12-14",
+      "endDate": "2027-07-22",
+      "experience": 3,
+      "about": "Fun project-based coding lessons for ages 8-15 with weekly demos. With 3+ years of experience and 150+ happy clients around Guindy, Divya focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Personalised study plan",
+        "Printed notes and practice sheets",
+        "Concept-first lessons with real-life examples",
+        "Weekly tests and progress reports"
+      ],
+      "reviews": [
+        {
+          "name": "Zoya H.",
+          "rating": 5,
+          "text": "Always on time and well prepared.",
+          "date": "2026-11-04"
+        },
+        {
+          "name": "Faizal A.",
+          "rating": 5,
+          "text": "My daughter's marks improved in just two months.",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Pooja N.",
+          "rating": 4,
+          "text": "Great doubt-clearing sessions, highly recommended.",
+          "date": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Suresh Babu",
+      "category": "Tutoring",
+      "title": "Commerce & Accounts Tuition (11-12)",
+      "description": "Clear notes, tricky-problem practice and board exam crash courses.",
+      "availability": "Mon-Fri, 4-7 PM",
+      "location": "Tambaram, Chennai",
+      "contact": "9003344556",
+      "rating": 4.6,
+      "featured": false,
+      "createdAt": "2026-12-12T10:00:00Z",
+      "gender": "m",
+      "avatar": 12,
+      "sample": true,
+      "photos": [
+        "photo-1434030216411-0b793f4b4173",
+        "photo-1509062522246-3755977927d7"
+      ],
+      "image": "",
+      "startDate": "2026-12-15",
+      "endDate": "2027-08-05",
+      "experience": 10,
+      "about": "Clear notes, tricky-problem practice and board exam crash courses. With 10+ years of experience and 187+ happy clients around Tambaram, Suresh focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Printed notes and practice sheets",
+        "Concept-first lessons with real-life examples",
+        "Weekly tests and progress reports",
+        "Doubt-clearing sessions after class"
+      ],
+      "reviews": [
+        {
+          "name": "Mohan B.",
+          "rating": 5,
+          "text": "Affordable and result-oriented.",
+          "date": "2026-11-07"
+        },
+        {
+          "name": "Sneha V.",
+          "rating": 4,
+          "text": "Patient teacher and very clear explanations.",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "Vignesh T.",
+          "rating": 5,
+          "text": "Practice tests really boosted my confidence.",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Fatima Begum",
+      "category": "Tailoring",
+      "title": "Bridal & Party Wear Designer",
+      "description": "Custom lehengas, saree falls and hand embroidery with trial fittings.",
+      "availability": "Mon-Sat, 11 AM-7 PM",
+      "location": "Mylapore, Chennai",
+      "contact": "9884455667",
+      "rating": 4.9,
+      "featured": false,
+      "createdAt": "2026-12-13T10:00:00Z",
+      "gender": "f",
+      "avatar": 21,
+      "sample": true,
+      "photos": [
+        "photo-1452860606245-08befc0ff44b",
+        "photo-1605289355680-75fb41239154"
+      ],
+      "image": "",
+      "startDate": "2026-12-16",
+      "endDate": "2027-03-22",
+      "experience": 7,
+      "about": "Custom lehengas, saree falls and hand embroidery with trial fittings. With 7+ years of experience and 224+ happy clients around Mylapore, Fatima focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Free measurement and fitting consultation",
+        "Hand and machine embroidery options",
+        "Fabric selection guidance",
+        "Trial fitting before final finish"
+      ],
+      "reviews": [
+        {
+          "name": "Ananya R.",
+          "rating": 4,
+          "text": "Perfect fit and neat finishing!",
+          "date": "2026-11-10"
+        },
+        {
+          "name": "Arvind K.",
+          "rating": 5,
+          "text": "The embroidery work was beautiful.",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Zoya H.",
+          "rating": 5,
+          "text": "Great value for money.",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Murugan S",
+      "category": "Tailoring",
+      "title": "Men's Shirts, Suits & Alterations",
+      "description": "Perfect-fit shirts, trousers and suit alterations with quick turnaround.",
+      "availability": "Daily, 10 AM-8 PM",
+      "location": "Porur, Chennai",
+      "contact": "9710566778",
+      "rating": 4.6,
+      "featured": false,
+      "createdAt": "2026-12-14T10:00:00Z",
+      "gender": "m",
+      "avatar": 8,
+      "sample": true,
+      "photos": [
+        "photo-1605289355680-75fb41239154",
+        "photo-1469334031218-e382a71b716b"
+      ],
+      "image": "",
+      "startDate": "2026-12-17",
+      "endDate": "2027-04-05",
+      "experience": 4,
+      "about": "Perfect-fit shirts, trousers and suit alterations with quick turnaround. With 4+ years of experience and 261+ happy clients around Porur, Murugan focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Hand and machine embroidery options",
+        "Fabric selection guidance",
+        "Trial fitting before final finish",
+        "Free minor alterations within 7 days"
+      ],
+      "reviews": [
+        {
+          "name": "Karthik S.",
+          "rating": 5,
+          "text": "Delivered before the function, lovely stitching.",
+          "date": "2026-11-13"
+        },
+        {
+          "name": "Lavanya M.",
+          "rating": 5,
+          "text": "Understood exactly what I wanted.",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Mohan B.",
+          "rating": 4,
+          "text": "Alterations done quickly, very polite.",
+          "date": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Kavitha Rani",
+      "category": "Tailoring",
+      "title": "Kids Wear & Uniform Stitching",
+      "description": "Colourful kids' outfits, school uniforms and bulk orders at fair prices.",
+      "availability": "Mon-Sat, 9 AM-5 PM",
+      "location": "Velachery, Chennai",
+      "contact": "9655677889",
+      "rating": 4.7,
+      "featured": false,
+      "createdAt": "2026-12-15T10:00:00Z",
+      "gender": "f",
+      "avatar": 55,
+      "sample": true,
+      "photos": [
+        "photo-1469334031218-e382a71b716b",
+        "photo-1598300042247-d088f8ab3a91"
+      ],
+      "image": "",
+      "startDate": "2026-12-18",
+      "endDate": "2027-04-19",
+      "experience": 11,
+      "about": "Colourful kids' outfits, school uniforms and bulk orders at fair prices. With 11+ years of experience and 298+ happy clients around Velachery, Kavitha focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Fabric selection guidance",
+        "Trial fitting before final finish",
+        "Free minor alterations within 7 days",
+        "Express delivery on request"
+      ],
+      "reviews": [
+        {
+          "name": "Meera P.",
+          "rating": 5,
+          "text": "The embroidery work was beautiful.",
+          "date": "2026-11-16"
+        },
+        {
+          "name": "Rahul D.",
+          "rating": 4,
+          "text": "Great value for money.",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "Ananya R.",
+          "rating": 5,
+          "text": "Perfect fit and neat finishing!",
+          "date": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Imran Sheikh",
+      "category": "Repairs",
+      "title": "Mobile & Laptop Repair",
+      "description": "Screen, battery and software fixes with genuine parts and same-day service.",
+      "availability": "Daily, 10 AM-9 PM",
+      "location": "T. Nagar, Chennai",
+      "contact": "9940788990",
+      "rating": 4.8,
+      "featured": false,
+      "createdAt": "2026-12-16T10:00:00Z",
+      "gender": "m",
+      "avatar": 25,
+      "sample": true,
+      "photos": [
+        "photo-1621905251189-08b45d6a269e",
+        "photo-1581092160562-40aa08e78837"
+      ],
+      "image": "",
+      "startDate": "2026-12-19",
+      "endDate": "2027-05-03",
+      "experience": 8,
+      "about": "Screen, battery and software fixes with genuine parts and same-day service. With 8+ years of experience and 75+ happy clients around T. Nagar, Imran focuses on friendly, reliable and affordable service.",
+      "content": [
+        "30-day service warranty",
+        "Same-day visit in your area",
+        "Safe, clean and tidy workmanship",
+        "Free on-site diagnosis"
+      ],
+      "reviews": [
+        {
+          "name": "Faizal A.",
+          "rating": 4,
+          "text": "Solved a problem others couldn't.",
+          "date": "2026-11-19"
+        },
+        {
+          "name": "Pooja N.",
+          "rating": 5,
+          "text": "Very professional and friendly.",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Karthik S.",
+          "rating": 5,
+          "text": "Honest pricing, no surprises.",
+          "date": "2026-11-02"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Selvam P",
+      "category": "Repairs",
+      "title": "Plumbing & Electrical Fixes",
+      "description": "Leaks, wiring, fans and switchboards fixed fast by an experienced technician.",
+      "availability": "Daily, 8 AM-8 PM",
+      "location": "Anna Nagar, Chennai",
+      "contact": "9789899001",
+      "rating": 4.7,
+      "featured": false,
+      "createdAt": "2026-12-17T10:00:00Z",
+      "gender": "m",
+      "avatar": 40,
+      "sample": true,
+      "photos": [
+        "photo-1581092160562-40aa08e78837",
+        "photo-1504328345606-18bbc8c9d7d1"
+      ],
+      "image": "",
+      "startDate": "2026-12-20",
+      "endDate": "2027-05-17",
+      "experience": 5,
+      "about": "Leaks, wiring, fans and switchboards fixed fast by an experienced technician. With 5+ years of experience and 112+ happy clients around Anna Nagar, Selvam focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Same-day visit in your area",
+        "Safe, clean and tidy workmanship",
+        "Free on-site diagnosis",
+        "Genuine spare parts only"
+      ],
+      "reviews": [
+        {
+          "name": "Sneha V.",
+          "rating": 5,
+          "text": "Warranty honoured without any fuss.",
+          "date": "2026-11-22"
+        },
+        {
+          "name": "Vignesh T.",
+          "rating": 5,
+          "text": "Arrived on time and fixed it in one visit.",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Meera P.",
+          "rating": 4,
+          "text": "Good quality parts and clean work.",
+          "date": "2026-11-05"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Deepa Joseph",
+      "category": "Repairs",
+      "title": "Furniture Repair & Carpentry",
+      "description": "Sofa, wardrobe and door repairs plus custom woodwork at your home.",
+      "availability": "Mon-Sat, 9 AM-6 PM",
+      "location": "Kodambakkam, Chennai",
+      "contact": "9500900112",
+      "rating": 4.5,
+      "featured": false,
+      "createdAt": "2026-12-18T10:00:00Z",
+      "gender": "f",
+      "avatar": 30,
+      "sample": true,
+      "photos": [
+        "photo-1504328345606-18bbc8c9d7d1",
+        "photo-1588508065123-287b28e013da"
+      ],
+      "image": "",
+      "startDate": "2026-12-21",
+      "endDate": "2027-05-31",
+      "experience": 12,
+      "about": "Sofa, wardrobe and door repairs plus custom woodwork at your home. With 12+ years of experience and 149+ happy clients around Kodambakkam, Deepa focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Safe, clean and tidy workmanship",
+        "Free on-site diagnosis",
+        "Genuine spare parts only",
+        "Transparent price before work starts"
+      ],
+      "reviews": [
+        {
+          "name": "Arvind K.",
+          "rating": 5,
+          "text": "Very professional and friendly.",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "Zoya H.",
+          "rating": 4,
+          "text": "Honest pricing, no surprises.",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Faizal A.",
+          "rating": 5,
+          "text": "Solved a problem others couldn't.",
+          "date": "2026-11-08"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Rohit Verma",
+      "category": "Creative",
+      "title": "Wedding & Event Photography",
+      "description": "Candid shots, cinematic reels and quick edits for weddings and birthdays.",
+      "availability": "Weekends & on booking",
+      "location": "Besant Nagar, Chennai",
+      "contact": "9884011223",
+      "rating": 4.9,
+      "featured": false,
+      "createdAt": "2026-12-19T10:00:00Z",
+      "gender": "m",
+      "avatar": 18,
+      "sample": true,
+      "photos": [
+        "photo-1561070791-2526d30994b5",
+        "photo-1492691527719-9d1e07e534b4"
+      ],
+      "image": "",
+      "startDate": "2026-12-22",
+      "endDate": "2027-06-14",
+      "experience": 9,
+      "about": "Candid shots, cinematic reels and quick edits for weddings and birthdays. With 9+ years of experience and 186+ happy clients around Besant Nagar, Rohit focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Discovery call to understand your idea",
+        "2 free revisions included",
+        "Source files delivered on completion",
+        "Fast turnaround with progress previews"
+      ],
+      "reviews": [
+        {
+          "name": "Lavanya M.",
+          "rating": 4,
+          "text": "Exceeded my expectations, loved the result!",
+          "date": "2026-11-01"
+        },
+        {
+          "name": "Mohan B.",
+          "rating": 5,
+          "text": "Creative ideas that suited my brand.",
+          "date": "2026-12-06"
+        },
+        {
+          "name": "Sneha V.",
+          "rating": 5,
+          "text": "Worth every rupee.",
+          "date": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Nisha Thomas",
+      "category": "Creative",
+      "title": "Video Editing & Reels",
+      "description": "Reels, YouTube edits, subtitles and thumbnails delivered in 48 hours.",
+      "availability": "Flexible, online",
+      "location": "Porur, Chennai",
+      "contact": "9962122334",
+      "rating": 4.7,
+      "featured": false,
+      "createdAt": "2026-12-20T10:00:00Z",
+      "gender": "f",
+      "avatar": 33,
+      "sample": true,
+      "photos": [
+        "photo-1492691527719-9d1e07e534b4",
+        "photo-1536240478700-b869070f9279"
+      ],
+      "image": "",
+      "startDate": "2026-12-23",
+      "endDate": "2027-06-28",
+      "experience": 6,
+      "about": "Reels, YouTube edits, subtitles and thumbnails delivered in 48 hours. With 6+ years of experience and 223+ happy clients around Porur, Nisha focuses on friendly, reliable and affordable service.",
+      "content": [
+        "2 free revisions included",
+        "Source files delivered on completion",
+        "Fast turnaround with progress previews",
+        "Commercial-use licence included"
+      ],
+      "reviews": [
+        {
+          "name": "Rahul D.",
+          "rating": 5,
+          "text": "Quick replies and great communication.",
+          "date": "2026-11-04"
+        },
+        {
+          "name": "Ananya R.",
+          "rating": 5,
+          "text": "Delivered earlier than promised.",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Arvind K.",
+          "rating": 4,
+          "text": "Will definitely work with again.",
+          "date": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Gautham R",
+      "category": "Creative",
+      "title": "Hand-Drawn Portraits & Mehndi Art",
+      "description": "Pencil portraits, canvas art and bridal mehndi designs.",
+      "availability": "Tue-Sun, 12-8 PM",
+      "location": "Mylapore, Chennai",
+      "contact": "9003233445",
+      "rating": 4.8,
+      "featured": false,
+      "createdAt": "2026-12-21T10:00:00Z",
+      "gender": "m",
+      "avatar": 61,
+      "sample": true,
+      "photos": [
+        "photo-1536240478700-b869070f9279",
+        "photo-1452802447250-470a88ac82bc"
+      ],
+      "image": "",
+      "startDate": "2026-12-14",
+      "endDate": "2027-07-02",
+      "experience": 3,
+      "about": "Pencil portraits, canvas art and bridal mehndi designs. With 3+ years of experience and 260+ happy clients around Mylapore, Gautham focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Source files delivered on completion",
+        "Fast turnaround with progress previews",
+        "Commercial-use licence included",
+        "Tips to maintain your brand style"
+      ],
+      "reviews": [
+        {
+          "name": "Pooja N.",
+          "rating": 5,
+          "text": "Creative ideas that suited my brand.",
+          "date": "2026-11-07"
+        },
+        {
+          "name": "Karthik S.",
+          "rating": 4,
+          "text": "Worth every rupee.",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "Lavanya M.",
+          "rating": 5,
+          "text": "Exceeded my expectations, loved the result!",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Rukmini Patti",
+      "category": "Cooking",
+      "title": "Traditional Sweets & Snacks",
+      "description": "Murukku, laddu, adhirasam and festival hampers made fresh to order.",
+      "availability": "Daily, 8 AM-6 PM",
+      "location": "Mylapore, Chennai",
+      "contact": "9841344556",
+      "rating": 4.9,
+      "featured": false,
+      "createdAt": "2026-12-22T10:00:00Z",
+      "gender": "f",
+      "avatar": 63,
+      "sample": true,
+      "photos": [
+        "photo-1466637574441-749b8f19452f",
+        "photo-1565299624946-b28f40a0ae38"
+      ],
+      "image": "",
+      "startDate": "2026-12-15",
+      "endDate": "2027-07-16",
+      "experience": 10,
+      "about": "Murukku, laddu, adhirasam and festival hampers made fresh to order. With 10+ years of experience and 297+ happy clients around Mylapore, Rukmini focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Hands-on demo and recipe cards",
+        "Live counters for events (on request)",
+        "Doorstep delivery within the area",
+        "Fresh ingredients, no artificial colours"
+      ],
+      "reviews": [
+        {
+          "name": "Vignesh T.",
+          "rating": 4,
+          "text": "Handled our function smoothly.",
+          "date": "2026-11-10"
+        },
+        {
+          "name": "Meera P.",
+          "rating": 5,
+          "text": "The recipe class was fun and easy.",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Rahul D.",
+          "rating": 5,
+          "text": "Hygienic and perfectly packed.",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Anwar Basha",
+      "category": "Cooking",
+      "title": "Biryani & Party Catering",
+      "description": "Dum biryani, kebabs and full party menus for 20-200 guests.",
+      "availability": "Daily, by booking",
+      "location": "Tambaram, Chennai",
+      "contact": "9677455667",
+      "rating": 4.8,
+      "featured": false,
+      "createdAt": "2026-12-23T10:00:00Z",
+      "gender": "m",
+      "avatar": 50,
+      "sample": true,
+      "photos": [
+        "photo-1565299624946-b28f40a0ae38",
+        "photo-1578985545062-69928b1d9587"
+      ],
+      "image": "",
+      "startDate": "2026-12-16",
+      "endDate": "2027-07-30",
+      "experience": 7,
+      "about": "Dum biryani, kebabs and full party menus for 20-200 guests. With 7+ years of experience and 74+ happy clients around Tambaram, Anwar focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Live counters for events (on request)",
+        "Doorstep delivery within the area",
+        "Fresh ingredients, no artificial colours",
+        "Menu customised to your taste and budget"
+      ],
+      "reviews": [
+        {
+          "name": "Zoya H.",
+          "rating": 5,
+          "text": "Generous portions at a fair price.",
+          "date": "2026-11-13"
+        },
+        {
+          "name": "Faizal A.",
+          "rating": 5,
+          "text": "Food was fresh and delicious, guests loved it!",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Pooja N.",
+          "rating": 4,
+          "text": "Tasted just like home.",
+          "date": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Shreya Gupta",
+      "category": "Cooking",
+      "title": "Eggless Cakes & Baking Classes",
+      "description": "Custom birthday cakes, cupcakes and beginner baking workshops.",
+      "availability": "Tue-Sun, 10 AM-6 PM",
+      "location": "Anna Nagar, Chennai",
+      "contact": "9790566778",
+      "rating": 4.7,
+      "featured": false,
+      "createdAt": "2026-12-24T10:00:00Z",
+      "gender": "f",
+      "avatar": 28,
+      "sample": true,
+      "photos": [
+        "photo-1578985545062-69928b1d9587",
+        "photo-1414235077428-338989a2e8c0"
+      ],
+      "image": "",
+      "startDate": "2026-12-17",
+      "endDate": "2027-08-13",
+      "experience": 4,
+      "about": "Custom birthday cakes, cupcakes and beginner baking workshops. With 4+ years of experience and 111+ happy clients around Anna Nagar, Shreya focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Doorstep delivery within the area",
+        "Fresh ingredients, no artificial colours",
+        "Menu customised to your taste and budget",
+        "Hygienic preparation and packing"
+      ],
+      "reviews": [
+        {
+          "name": "Mohan B.",
+          "rating": 5,
+          "text": "The recipe class was fun and easy.",
+          "date": "2026-11-16"
+        },
+        {
+          "name": "Sneha V.",
+          "rating": 4,
+          "text": "Hygienic and perfectly packed.",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "Vignesh T.",
+          "rating": 5,
+          "text": "Handled our function smoothly.",
+          "date": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Vikram Singh",
+      "category": "Fitness",
+      "title": "Strength & Weight-Loss Training",
+      "description": "Personalised gym plans, diet guidance and progress tracking.",
+      "availability": "Daily, 5-9 AM & 5-8 PM",
+      "location": "Guindy, Chennai",
+      "contact": "9884677889",
+      "rating": 4.8,
+      "featured": false,
+      "createdAt": "2026-12-25T10:00:00Z",
+      "gender": "m",
+      "avatar": 36,
+      "sample": true,
+      "photos": [
+        "photo-1517836357463-d25dfeac3438",
+        "photo-1571019613454-1cb2f99b2d8b"
+      ],
+      "image": "",
+      "startDate": "2026-12-18",
+      "endDate": "2027-03-30",
+      "experience": 11,
+      "about": "Personalised gym plans, diet guidance and progress tracking. With 11+ years of experience and 148+ happy clients around Guindy, Vikram focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Fitness assessment on day one",
+        "Customised workout and diet plan",
+        "Small groups for personal attention",
+        "Weekly progress tracking"
+      ],
+      "reviews": [
+        {
+          "name": "Ananya R.",
+          "rating": 4,
+          "text": "Lost 6 kg in three months with great guidance.",
+          "date": "2026-11-19"
+        },
+        {
+          "name": "Arvind K.",
+          "rating": 5,
+          "text": "Sessions are fun and well planned.",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Zoya H.",
+          "rating": 5,
+          "text": "My kids enjoy every class.",
+          "date": "2026-11-02"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Anjali Pillai",
+      "category": "Fitness",
+      "title": "Zumba & Dance Fitness",
+      "description": "High-energy zumba and dance workouts in small friendly batches.",
+      "availability": "Mon-Sat, 6-7:30 AM",
+      "location": "Adyar, Chennai",
+      "contact": "9940788991",
+      "rating": 4.7,
+      "featured": false,
+      "createdAt": "2026-12-26T10:00:00Z",
+      "gender": "f",
+      "avatar": 24,
+      "sample": true,
+      "photos": [
+        "photo-1571019613454-1cb2f99b2d8b",
+        "photo-1534438327276-14e5300c3a48"
+      ],
+      "image": "",
+      "startDate": "2026-12-19",
+      "endDate": "2027-04-13",
+      "experience": 8,
+      "about": "High-energy zumba and dance workouts in small friendly batches. With 8+ years of experience and 185+ happy clients around Adyar, Anjali focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Customised workout and diet plan",
+        "Small groups for personal attention",
+        "Weekly progress tracking",
+        "Beginner-friendly warm-ups and stretches"
+      ],
+      "reviews": [
+        {
+          "name": "Karthik S.",
+          "rating": 5,
+          "text": "Very motivating and patient trainer.",
+          "date": "2026-11-22"
+        },
+        {
+          "name": "Lavanya M.",
+          "rating": 5,
+          "text": "Noticed better flexibility within weeks.",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Mohan B.",
+          "rating": 4,
+          "text": "Professional and punctual.",
+          "date": "2026-11-05"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Raman K",
+      "category": "Fitness",
+      "title": "Karate & Self-Defence for Kids",
+      "description": "Belt-grade karate with discipline, focus and safety skills.",
+      "availability": "Mon-Fri, 5-7 PM",
+      "location": "Kodambakkam, Chennai",
+      "contact": "9500899002",
+      "rating": 4.6,
+      "featured": false,
+      "createdAt": "2026-12-27T10:00:00Z",
+      "gender": "m",
+      "avatar": 15,
+      "sample": true,
+      "photos": [
+        "photo-1534438327276-14e5300c3a48",
+        "photo-1549719386-74dfcbf7dbed"
+      ],
+      "image": "",
+      "startDate": "2026-12-20",
+      "endDate": "2027-04-27",
+      "experience": 5,
+      "about": "Belt-grade karate with discipline, focus and safety skills. With 5+ years of experience and 222+ happy clients around Kodambakkam, Raman focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Small groups for personal attention",
+        "Weekly progress tracking",
+        "Beginner-friendly warm-ups and stretches",
+        "Flexible timings at home, park or studio"
+      ],
+      "reviews": [
+        {
+          "name": "Meera P.",
+          "rating": 5,
+          "text": "Sessions are fun and well planned.",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "Rahul D.",
+          "rating": 4,
+          "text": "My kids enjoy every class.",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Ananya R.",
+          "rating": 5,
+          "text": "Lost 6 kg in three months with great guidance.",
+          "date": "2026-11-08"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Gayathri Ramesh",
+      "category": "Music",
+      "title": "Carnatic Vocal Classes",
+      "description": "Foundation to advanced Carnatic with swaras, varnams and kritis.",
+      "availability": "Mon-Sat, 4-8 PM",
+      "location": "Mylapore, Chennai",
+      "contact": "9841900113",
+      "rating": 4.9,
+      "featured": false,
+      "createdAt": "2026-12-28T10:00:00Z",
+      "gender": "f",
+      "avatar": 66,
+      "sample": true,
+      "photos": [
+        "photo-1510915361894-db8b60106cb1",
+        "photo-1514320291840-2e0a9bf2a9ae"
+      ],
+      "image": "",
+      "startDate": "2026-12-21",
+      "endDate": "2027-05-11",
+      "experience": 12,
+      "about": "Foundation to advanced Carnatic with swaras, varnams and kritis. With 12+ years of experience and 259+ happy clients around Mylapore, Gayathri focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Preparation for grade exams and stage shows",
+        "Free trial class for new students",
+        "Instrument guidance before you buy",
+        "Structured syllabus from basics to advanced"
+      ],
+      "reviews": [
+        {
+          "name": "Faizal A.",
+          "rating": 4,
+          "text": "My son cleared his grade exam with distinction.",
+          "date": "2026-11-01"
+        },
+        {
+          "name": "Pooja N.",
+          "rating": 5,
+          "text": "Flexible timings and a friendly approach.",
+          "date": "2026-12-06"
+        },
+        {
+          "name": "Karthik S.",
+          "rating": 5,
+          "text": "Teaches with a lot of patience.",
+          "date": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Daniel Joseph",
+      "category": "Music",
+      "title": "Drums & Percussion Lessons",
+      "description": "Rock, pop and rhythm basics on acoustic and electronic drum kits.",
+      "availability": "Tue-Sun, 5-9 PM",
+      "location": "Velachery, Chennai",
+      "contact": "9962011224",
+      "rating": 4.6,
+      "featured": false,
+      "createdAt": "2026-12-01T10:00:00Z",
+      "gender": "m",
+      "avatar": 22,
+      "sample": true,
+      "photos": [
+        "photo-1514320291840-2e0a9bf2a9ae",
+        "photo-1493225457124-a3eb161ffa5f"
+      ],
+      "image": "",
+      "startDate": "2026-12-22",
+      "endDate": "2027-05-25",
+      "experience": 9,
+      "about": "Rock, pop and rhythm basics on acoustic and electronic drum kits. With 9+ years of experience and 296+ happy clients around Velachery, Daniel focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Free trial class for new students",
+        "Instrument guidance before you buy",
+        "Structured syllabus from basics to advanced",
+        "Learn songs you love from week one"
+      ],
+      "reviews": [
+        {
+          "name": "Sneha V.",
+          "rating": 5,
+          "text": "Wonderful teacher with deep knowledge.",
+          "date": "2026-11-04"
+        },
+        {
+          "name": "Vignesh T.",
+          "rating": 5,
+          "text": "Learnt my first song in two weeks!",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Meera P.",
+          "rating": 4,
+          "text": "Classes are structured and enjoyable.",
+          "date": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Ishaan Malik",
+      "category": "Music",
+      "title": "Music Production & DJ Basics",
+      "description": "Learn FL Studio, mixing and live DJ setup from scratch.",
+      "availability": "Weekends, 11 AM-5 PM",
+      "location": "T. Nagar, Chennai",
+      "contact": "9003122335",
+      "rating": 4.7,
+      "featured": false,
+      "createdAt": "2026-12-02T10:00:00Z",
+      "gender": "m",
+      "avatar": 3,
+      "sample": true,
+      "photos": [
+        "photo-1493225457124-a3eb161ffa5f",
+        "photo-1519892300165-cb5542fb47c7"
+      ],
+      "image": "",
+      "startDate": "2026-12-23",
+      "endDate": "2027-06-08",
+      "experience": 6,
+      "about": "Learn FL Studio, mixing and live DJ setup from scratch. With 6+ years of experience and 73+ happy clients around T. Nagar, Ishaan focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Instrument guidance before you buy",
+        "Structured syllabus from basics to advanced",
+        "Learn songs you love from week one",
+        "Practice plans and recorded lessons"
+      ],
+      "reviews": [
+        {
+          "name": "Arvind K.",
+          "rating": 5,
+          "text": "Flexible timings and a friendly approach.",
+          "date": "2026-11-07"
+        },
+        {
+          "name": "Zoya H.",
+          "rating": 4,
+          "text": "Teaches with a lot of patience.",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "Faizal A.",
+          "rating": 5,
+          "text": "My son cleared his grade exam with distinction.",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Joseph Anthony",
+      "category": "Gardening",
+      "title": "Landscape & Lawn Maintenance",
+      "description": "Lawn care, hedge trimming and garden makeovers for homes and offices.",
+      "availability": "Mon-Sat, 7 AM-1 PM",
+      "location": "Besant Nagar, Chennai",
+      "contact": "9884233446",
+      "rating": 4.6,
+      "featured": false,
+      "createdAt": "2026-12-03T10:00:00Z",
+      "gender": "m",
+      "avatar": 29,
+      "sample": true,
+      "photos": [
+        "photo-1585320806297-9794b3e4eeae",
+        "photo-1466692476868-aef1dfb1e735"
+      ],
+      "image": "",
+      "startDate": "2026-12-14",
+      "endDate": "2027-06-12",
+      "experience": 3,
+      "about": "Lawn care, hedge trimming and garden makeovers for homes and offices. With 3+ years of experience and 110+ happy clients around Besant Nagar, Joseph focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Soil and sunlight assessment",
+        "Plant selection for your climate",
+        "Organic compost and pest control tips",
+        "Monthly care schedule"
+      ],
+      "reviews": [
+        {
+          "name": "Lavanya M.",
+          "rating": 4,
+          "text": "Our terrace looks like a green paradise now.",
+          "date": "2026-11-10"
+        },
+        {
+          "name": "Mohan B.",
+          "rating": 5,
+          "text": "Plants are thriving months later.",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Sneha V.",
+          "rating": 5,
+          "text": "Gave useful tips for plant care.",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Padma Krishnan",
+      "category": "Gardening",
+      "title": "Indoor Plants & Terrarium Workshops",
+      "description": "Low-maintenance indoor plants, terrariums and gifting hampers.",
+      "availability": "Sat-Sun, 10 AM-5 PM",
+      "location": "Anna Nagar, Chennai",
+      "contact": "9710344557",
+      "rating": 4.8,
+      "featured": false,
+      "createdAt": "2026-12-04T10:00:00Z",
+      "gender": "f",
+      "avatar": 47,
+      "sample": true,
+      "photos": [
+        "photo-1466692476868-aef1dfb1e735",
+        "photo-1459156212016-c812468e2115"
+      ],
+      "image": "",
+      "startDate": "2026-12-15",
+      "endDate": "2027-06-26",
+      "experience": 10,
+      "about": "Low-maintenance indoor plants, terrariums and gifting hampers. With 10+ years of experience and 147+ happy clients around Anna Nagar, Padma focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Plant selection for your climate",
+        "Organic compost and pest control tips",
+        "Monthly care schedule",
+        "Installation of pots, grow-bags and drip lines"
+      ],
+      "reviews": [
+        {
+          "name": "Rahul D.",
+          "rating": 5,
+          "text": "Very knowledgeable about plants.",
+          "date": "2026-11-13"
+        },
+        {
+          "name": "Ananya R.",
+          "rating": 5,
+          "text": "Neat work and polite team.",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Arvind K.",
+          "rating": 4,
+          "text": "Reasonable price and quality plants.",
+          "date": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Basheer Ali",
+      "category": "Gardening",
+      "title": "Organic Kitchen Garden Setup",
+      "description": "Grow-bags, compost and seasonal vegetable plans for your terrace.",
+      "availability": "Mon-Sat, 6 AM-12 PM",
+      "location": "Porur, Chennai",
+      "contact": "9655455668",
+      "rating": 4.7,
+      "featured": false,
+      "createdAt": "2026-12-05T10:00:00Z",
+      "gender": "m",
+      "avatar": 52,
+      "sample": true,
+      "photos": [
+        "photo-1459156212016-c812468e2115",
+        "photo-1491147334573-44cbb4602074"
+      ],
+      "image": "",
+      "startDate": "2026-12-16",
+      "endDate": "2027-07-10",
+      "experience": 7,
+      "about": "Grow-bags, compost and seasonal vegetable plans for your terrace. With 7+ years of experience and 184+ happy clients around Porur, Basheer focuses on friendly, reliable and affordable service.",
+      "content": [
+        "Organic compost and pest control tips",
+        "Monthly care schedule",
+        "Installation of pots, grow-bags and drip lines",
+        "Follow-up visits and support"
+      ],
+      "reviews": [
+        {
+          "name": "Pooja N.",
+          "rating": 5,
+          "text": "Plants are thriving months later.",
+          "date": "2026-11-16"
+        },
+        {
+          "name": "Karthik S.",
+          "rating": 4,
+          "text": "Gave useful tips for plant care.",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "Lavanya M.",
+          "rating": 5,
+          "text": "Our terrace looks like a green paradise now.",
+          "date": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "name": "Bharanipriya Pandurangan",
+      "category": "Gardening",
+      "customCategory": "",
+      "description": "Lawn care, hedge trimming and garden makeovers for homes and offices.…",
+      "days": [
+        "Mon",
+        "Sat"
+      ],
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "from": "11:00",
+      "until": "14:00",
+      "availability": "Mon, Sat · 11:00 AM – 2:00 PM",
+      "location": "Tambaram, Chennai",
+      "contact": "7010924820",
+      "photos": [],
+      "image": "",
+      "personImage": "",
+      "rating": 0,
+      "reviews": [],
+      "featured": false,
+      "createdAt": "2026-12-22T15:53:32.905Z",
+      "title": "Gardening services by Bharanipriya",
+      "about": "Lawn care, hedge trimming and garden makeovers for homes and offices.…",
+      "content": [],
+      "experience": 0,
+      "id": 33
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Divya M.",
+      "text": "Found a tailor in my own street within minutes. Beautiful stitching!",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "name": "Suresh P.",
+      "text": "Listing my repair service brought me 12 new customers in a week.",
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "name": "Farah A.",
+      "text": "My son loves his guitar classes. Super trustworthy platform.",
+      "rating": 4
+    }
+  ],
+  "messages": []
+}

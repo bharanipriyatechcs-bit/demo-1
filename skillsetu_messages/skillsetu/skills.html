@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en" data-bs-theme="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Browse Skills · SkillSetu</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"><link href="css/style.css" rel="stylesheet"><style>
+.vt{display:inline-flex;border:1px solid var(--bd);border-radius:50px;overflow:hidden;background:var(--card)}
+.vt button{border:0;background:transparent;color:#cfcfe0;padding:.4rem 1rem;font-size:.85rem;transition:.25s}
+.vt button.on{background:var(--grad);color:#fff}
+.vt button i{margin-right:.35rem}
+#grid.list-view>[class*=col-]{flex:0 0 100%;max-width:100%;width:100%}
+#grid.list-view .skill-card{flex-direction:row}
+#grid.list-view .skill-card:hover{transform:translateY(-4px)}
+#grid.list-view .thumb-wrap{flex:0 0 280px;max-width:280px}
+#grid.list-view .skill-card .thumb{height:100%;min-height:210px}
+#grid.list-view .skill-card>.p-3{flex:1;min-width:0}
+#grid.list-view .skill-card>.p-3>.btn-grad{width:auto!important;align-self:flex-start}
+@media(max-width:575px){#grid.list-view .skill-card{flex-direction:column}#grid.list-view .thumb-wrap{flex:none;max-width:none}#grid.list-view .skill-card .thumb{height:190px;min-height:0}}
+</style>
+</head><body>
+<main><div class="page-head"><div class="container"><span class="eyebrow">Marketplace</span><h1>Browse <span class="grad-text">Skills</span></h1></div></div>
+<section class="container pt-4"><div class="glass p-3 mb-4"><div class="row g-3 align-items-end">
+<div class="col-lg-4"><label class="flab" for="q">Search</label><input id="q" class="form-control" placeholder="Search name, skill, area…"></div>
+<div class="col-6 col-lg-3"><label class="flab" for="loc">Sort by location</label><select id="loc" class="form-select"><option value="">All areas</option></select></div>
+<div class="col-6 col-lg-3"><label class="flab" for="sort">Sort by</label><select id="sort" class="form-select"><option value="new">Newest</option><option value="rate">Top rated</option><option value="start">Starting soonest</option><option value="az">Name A–Z</option></select></div>
+<div class="col-lg-2"><button id="favOnly" class="btn btn-ghost w-100 py-2"><i class="bi bi-heart"></i> Saved</button></div></div>
+<div class="mt-3"><span class="flab">Sort by skill</span><div id="chips" class="d-flex flex-wrap gap-2"></div></div></div>
+<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3"><p class="meta mb-0" id="count" aria-live="polite"></p><div class="vt" role="group" aria-label="Change view"><button id="vg" type="button" aria-pressed="true"><i class="bi bi-grid-3x3-gap-fill"></i>Grid</button><button id="vl" type="button" aria-pressed="false"><i class="bi bi-list-ul"></i>List</button></div></div><div class="row g-4" id="grid"><div class="col-md-4"><div class="skeleton"></div></div><div class="col-md-4"><div class="skeleton"></div></div><div class="col-md-4"><div class="skeleton"></div></div></div>
+<div id="empty" class="text-center py-5 d-none"><h4>No skills found 😕</h4><p class="meta">Try another keyword or category.</p></div></section></main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="https://cdn.jsdelivr.net/npm/axios@1.7.2/dist/axios.min.js"></script><script src="js/app.js"></script>
+<script>
+layout('skills.html');
+let ALL=[],cat='All',fo=false;const P=new URLSearchParams(location.search);
+const $=id=>document.getElementById(id);
+async function load(){try{
+const [{data:s},{data:c}]=await Promise.all([api.get('/skills'),api.get('/categories')]);ALL=s;
+$('chips').innerHTML=['All',...c.map(x=>x.name)].map(n=>`<button class="chip ${n===cat?'active':''}" data-c="${n}">${ICONS[n]||'✨'} ${n}</button>`).join('');
+$('loc').innerHTML='<option value="">All areas</option>'+[...new Set(s.map(x=>x.location))].map(l=>`<option>${esc(l)}</option>`).join('');
+if(P.get('cat'))cat=P.get('cat');if(P.get('q'))$('q').value=P.get('q');if(P.get('fav')){fo=true;$('favOnly').classList.add('active')}
+render();if(P.get('view'))location.replace('skill.html?id='+P.get('view'))}catch(e){$('grid').innerHTML='';toast('Cannot reach json-server. Run: npm start',true)}}
+function render(){
+document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('active',b.dataset.c===cat));
+const q=$('q').value.toLowerCase(),l=$('loc').value,f=favs();
+let r=ALL.filter(s=>(cat==='All'||s.category===cat)&&(!l||s.location===l)&&(!fo||f.includes(s.id))&&(`${s.name} ${s.title} ${s.category} ${s.description} ${s.location}`.toLowerCase().includes(q)));
+const so=$('sort').value;r.sort((a,b)=>so==='rate'?(b.rating||0)-(a.rating||0):so==='start'?String(a.startDate||'9').localeCompare(String(b.startDate||'9')):so==='az'?a.name.localeCompare(b.name):b.id-a.id);
+$('grid').innerHTML=r.map(cardHTML).join('');$('count').textContent=`${r.length} listing${r.length!==1?'s':''} found`;$('empty').classList.toggle('d-none',r.length>0);reveal()}
+document.addEventListener('click',e=>{const c=e.target.closest('[data-c]');if(c){cat=c.dataset.c;render()}const v=e.target.closest('[data-view]');if(v)location.href='skill.html?id='+v.dataset.view});
+['q','loc','sort'].forEach(i=>$(i).addEventListener('input',render));
+$('favOnly').onclick=()=>{fo=!fo;$('favOnly').classList.toggle('active',fo);render()};
+function setView(v){try{localStorage.setItem('ss_view',v)}catch{}$('grid').classList.toggle('list-view',v==='list');$('vg').classList.toggle('on',v!=='list');$('vl').classList.toggle('on',v==='list');$('vg').setAttribute('aria-pressed',v!=='list');$('vl').setAttribute('aria-pressed',v==='list')}
+$('vg').onclick=()=>setView('grid');$('vl').onclick=()=>setView('list');
+(()=>{let v='grid';try{v=localStorage.getItem('ss_view')||'grid'}catch{}setView(v)})();
+load();
+</script></body></html>

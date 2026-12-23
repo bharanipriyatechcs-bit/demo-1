@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en" data-bs-theme="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Home · SkillSetu</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"><link href="css/style.css" rel="stylesheet"><style>
+.hero-collage{position:relative;height:520px;max-width:520px;margin-left:auto}
+.hc{position:absolute;object-fit:cover;border-radius:24px;border:1px solid var(--bd);box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.hc.a{width:58%;height:62%;top:0;right:0}
+.hc.b{width:46%;height:40%;top:30%;left:0}
+.hc.c{width:44%;height:36%;bottom:0;left:18%}
+.hc.d{width:40%;height:34%;bottom:6%;right:0}
+.hc-badge{position:absolute;left:4%;top:4%;display:flex;align-items:center;gap:.7rem;padding:.7rem 1rem;border-radius:16px;background:rgba(15,15,26,.82);border:1px solid var(--bd);backdrop-filter:blur(10px)}
+.hc-badge img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid var(--v)}
+@media(max-width:991px){.hero-collage{display:none}}
+</style>
+</head><body>
+<main>
+<section class="hero"><div class="container"><div class="row"><div class="col-lg-7">
+<span class="eyebrow">Local talent · Trusted neighbours</span>
+<h1 class="mt-2">Discover <span class="grad-text">skills</span> right in your neighbourhood</h1>
+<p class="lead text-secondary my-4">Tutors, tailors, repair experts and creators — rated and one tap away. Replace messy chat groups with one beautiful board.</p>
+<form class="hero-search mb-4" action="skills.html" role="search"><input name="q" placeholder="Try 'guitar', 'tailor', 'AC repair'…" aria-label="Search skills"><button class="btn btn-grad">Search</button></form>
+<a href="add.html" class="btn btn-ghost me-2">Post your skill</a><a href="categories.html" class="btn btn-ghost">Explore categories</a></div>
+<div class="col-lg-5 d-none d-lg-block"><div class="hero-collage" id="hc" aria-hidden="true"></div></div></div></div></section>
+<section class="container"><div class="row g-3">
+<div class="col-6 col-md-3"><div class="glass stat"><h3 class="grad-text" data-to="2400" data-s="+">0</h3><span class="meta">Skilled locals</span></div></div>
+<div class="col-6 col-md-3"><div class="glass stat"><h3 class="grad-text" data-to="8">0</h3><span class="meta">Categories</span></div></div>
+<div class="col-6 col-md-3"><div class="glass stat"><h3 class="grad-text" data-to="15000" data-s="+">0</h3><span class="meta">Happy neighbours</span></div></div>
+<div class="col-6 col-md-3"><div class="glass stat"><h3 class="grad-text" data-to="98" data-s="%">0</h3><span class="meta">Satisfaction</span></div></div></div></section>
+<section class="container"><div class="text-center mb-5"><span class="eyebrow">Featured</span><h2>Top-rated <span class="grad-text">professionals</span></h2></div><div class="row g-4" id="featured"></div>
+<div class="text-center mt-5"><a href="skills.html" class="btn btn-grad">See all listings</a></div></section>
+<section class="container"><div class="text-center mb-5"><span class="eyebrow">Simple</span><h2>How it <span class="grad-text">works</span></h2></div>
+<div class="row g-4 text-center"><div class="col-md-4 reveal"><div class="glass p-4 h-100"><div class="step-n">1</div><h4>Search</h4><p class="meta">Filter by category, area, rating or price.</p></div></div>
+<div class="col-md-4 reveal"><div class="glass p-4 h-100"><div class="step-n">2</div><h4>Connect</h4><p class="meta">Call or WhatsApp the expert instantly.</p></div></div>
+<div class="col-md-4 reveal"><div class="glass p-4 h-100"><div class="step-n">3</div><h4>Get it done</h4><p class="meta">Book, learn, create — and leave a rating.</p></div></div></div></section>
+<section class="container"><div class="text-center mb-5"><span class="eyebrow">Love from locals</span><h2>What people <span class="grad-text">say</span></h2></div><div class="row g-4" id="testi"></div></section>
+<section class="container"><div class="glass p-5 text-center" style="background:linear-gradient(rgba(7,7,13,.8),rgba(7,7,13,.8)),url('https://picsum.photos/seed/skillsetu-cta/1400/500') center/cover">
+<h2>Got a talent? <span class="grad-text">Let your street know.</span></h2><p class="meta">Listing is free and takes under a minute.</p><a href="add.html" class="btn btn-grad btn-lg">Add Your Skill</a></div></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="https://cdn.jsdelivr.net/npm/axios@1.7.2/dist/axios.min.js"></script><script src="js/app.js"></script>
+<script>
+layout('index.html');
+(()=>{const T=(c,i)=>(REMOTE[c]||[])[i],mk=(cls,c,i)=>`<img class="hc ${cls}" alt="" loading="eager" src="${uimg(T(c,i))}" onerror="this.onerror=null;this.src=art('${c}')">`;
+document.getElementById('hc').innerHTML=mk('a','Tutoring',0)+mk('b','Tailoring',0)+mk('c','Music',0)+mk('d','Cooking',0)+
+`<div class="hc-badge"><img alt="" src="https://randomuser.me/api/portraits/women/47.jpg" onerror="this.onerror=null;this.src=FALLBACK"><div><strong class="d-block small">Priya Sharma</strong><span class="stars small">★★★★★</span> <span class="meta">Maths tutor · Anna Nagar</span></div></div>`})();
+(async()=>{try{
+const [{data:sk},{data:ts},{data:cs}]=await Promise.all([api.get('/skills?featured=true'),api.get('/testimonials'),api.get('/categories')]);
+document.getElementById('featured').innerHTML=sk.map(cardHTML).join('');
+document.getElementById('testi').innerHTML=ts.map(t=>`<div class="col-md-4 reveal"><div class="glass p-4 h-100"><div class="stars">${stars(t.rating)}</div><p class="my-3">“${esc(t.text)}”</p><div class="d-flex align-items-center gap-2"><img class="avatar" alt="${esc(t.name)}" src="https://i.pravatar.cc/90?u=${esc(t.name)}"><strong>${esc(t.name)}</strong></div></div></div>`).join('');
+
+reveal();document.querySelectorAll('[data-to]').forEach(countUp);
+}catch(e){toast('Start json-server first: npm start',true)}})();
+document.addEventListener('click',e=>{const v=e.target.closest('[data-view]');if(v)location.href='skill.html?id='+v.dataset.view});
+</script></body></html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="en" data-bs-theme="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Add Your Skill · SkillSetu</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"><link href="css/style.css" rel="stylesheet"></head><body>
+<main><div class="page-head"><div class="container"><span class="eyebrow">Free listing</span><h1>Add <span class="grad-text">Your Skill</span></h1></div></div>
+<section class="container pt-4"><div class="row g-4"><div class="col-lg-7"><form id="f" class="form-card" novalidate>
+<span class="corner"><i class="bi bi-pencil-square"></i></span>
+<div class="tag">YOUR SKILL PROFILE · 01</div><h2 class="mb-1">Create your listing</h2><p class="meta">Fields marked with <span class="req">*</span> are required.</p>
+<div class="row g-3">
+<div class="col-md-6" data-f="name"><label class="form-label" for="name">Full name <span class="req">*</span></label><input id="name" class="form-control" maxlength="40" placeholder="e.g. Priya Kumar" autocomplete="name"><div class="err-t"></div></div>
+<div class="col-md-6" data-f="category"><label class="form-label" for="category">Skill category <span class="req">*</span></label><select id="category" class="form-select"><option value="">Select a category</option></select><div class="err-t"></div></div>
+<div class="col-12 d-none" data-f="otherCat"><label class="form-label" for="otherCat">Your skill type (Other) <span class="req">*</span></label><input id="otherCat" class="form-control" maxlength="30" placeholder="e.g. Mehndi, Photography, Driving"><div class="err-t"></div></div>
+<div class="col-12" data-f="description"><label class="form-label" for="description">Short description <span class="req">*</span></label><textarea id="description" rows="3" class="form-control" maxlength="180" placeholder="Tell people what you can help them with…"></textarea><div class="d-flex justify-content-between"><div class="err-t"></div><small class="meta ms-auto" id="cc">0/180</small></div></div>
+<div class="col-12" data-f="days"><label class="form-label">Available days <span class="req">*</span></label><div class="day-box" id="days" role="group" aria-label="Available days"></div><div class="err-t"></div></div>
+<div class="col-md-6" data-f="startDate"><label class="form-label" for="startDate">Start date <span class="req">*</span></label><input id="startDate" type="date" class="form-control"><div class="err-t"></div></div>
+<div class="col-md-6" data-f="endDate"><label class="form-label" for="endDate">End date <span class="req">*</span></label><input id="endDate" type="date" class="form-control"><div class="err-t"></div></div>
+<div class="col-md-6" data-f="from"><label class="form-label" for="from">Available from <span class="req">*</span></label><div class="time-pick" data-t="from" data-ap="AM"><select class="form-select th" aria-label="Start hour"><option value="">Hour</option></select><select class="form-select tm" aria-label="Start minutes"></select><div class="ampm" role="group" aria-label="Start AM or PM"><button type="button" data-v="AM">AM</button><button type="button" data-v="PM">PM</button></div></div><input id="from" type="hidden"><div class="err-t"></div></div>
+<div class="col-md-6" data-f="until"><label class="form-label" for="until">Available until <span class="req">*</span></label><div class="time-pick" data-t="until" data-ap="PM"><select class="form-select th" aria-label="End hour"><option value="">Hour</option></select><select class="form-select tm" aria-label="End minutes"></select><div class="ampm" role="group" aria-label="End AM or PM"><button type="button" data-v="AM">AM</button><button type="button" data-v="PM">PM</button></div></div><input id="until" type="hidden"><div class="err-t"></div></div>
+<div class="col-md-6" data-f="location"><label class="form-label" for="location">Location <span class="req">*</span></label><select id="location" class="form-select"><option value="">Select your area</option></select><div class="err-t"></div></div>
+<div class="col-md-6 d-none" data-f="otherLoc"><label class="form-label" for="otherLoc">Your area (Others) <span class="req">*</span></label><input id="otherLoc" class="form-control" maxlength="40" placeholder="e.g. Perungudi, Chennai"><div class="err-t"></div></div>
+<div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="usePhoto"><label class="form-check-label" for="usePhoto">Add skill / work photos (image links, up to 4)</label></div></div>
+<div class="col-12 d-none" data-f="photoUrl"><label class="form-label" for="photoUrl">Skill photo links <span class="req">*</span> <small class="meta">(one link per line)</small></label><textarea id="photoUrl" rows="3" class="form-control" maxlength="1800" placeholder="https://example.com/work1.jpg&#10;https://example.com/work2.jpg"></textarea><div class="err-t"></div></div>
+<div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="usePerson"><label class="form-check-label" for="usePerson">Add my own photo (image link)</label></div></div>
+<div class="col-12 d-none" data-f="personUrl"><label class="form-label" for="personUrl">Your photo link <span class="req">*</span></label><input id="personUrl" class="form-control" maxlength="500" placeholder="https://example.com/me.jpg"><div class="err-t"></div></div>
+<div class="col-12" data-f="contact"><label class="form-label" for="contact">Contact number <span class="req">*</span></label><div class="input-group"><span class="input-group-text">+91</span><input id="contact" class="form-control" inputmode="numeric" maxlength="10" placeholder="Enter 10-digit mobile number" autocomplete="tel-national"></div><div class="err-t"></div></div>
+</div>
+<button class="btn btn-grad w-100 mt-4 py-3" id="sub">Publish my skill &nbsp;<i class="bi bi-arrow-up-right"></i></button>
+<p class="meta text-center mt-3 mb-0"><i class="bi bi-shield-check"></i> Your information is used to help local people contact you.</p></form></div>
+<div class="col-lg-5"><div class="preview-sticky"><h5 class="mb-3">Live preview</h5><div class="row" id="pv"></div></div></div></div></section></main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="https://cdn.jsdelivr.net/npm/axios@1.7.2/dist/axios.min.js"></script><script src="js/app.js"></script>
+<script>layout('add.html');
+const P=new URLSearchParams(location.search),EDIT=P.get('edit')?+P.get('edit'):0;
+const $=id=>document.getElementById(id),W=k=>document.querySelector(`[data-f="${k}"]`);
+const AREAS=['Adyar','Anna Nagar','Besant Nagar','Guindy','Kodambakkam','Mylapore','Porur','T. Nagar','Tambaram','Velachery'];
+const DAYS=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];let sel=new Set();
+$('location').insertAdjacentHTML('beforeend',AREAS.map(a=>`<option value="${a}, Chennai">${a}</option>`).join('')+'<option value="Others">Others (type your area)</option>');
+$('days').innerHTML=DAYS.map(d=>`<button type="button" class="day" data-d="${d}" aria-pressed="false">${d}</button>`).join('');
+const iso=d=>new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10),today=new Date(),TD=iso(today);
+const lim=iso(new Date(today.getFullYear()+2,today.getMonth(),today.getDate()));
+$('startDate').min=TD;$('startDate').max=lim;$('endDate').min=TD;$('endDate').max=lim;
+const pad=n=>String(n).padStart(2,'0');
+const setAP=(box,v)=>box.querySelectorAll('.ampm button').forEach(b=>{b.classList.toggle('on',b.dataset.v===v);b.setAttribute('aria-pressed',b.dataset.v===v)});
+const getAP=box=>box.querySelector('.ampm .on').dataset.v;
+function setTime(id,v){const box=document.querySelector(`[data-t="${id}"]`),h=box.querySelector('.th'),m=box.querySelector('.tm');
+if(!v){h.value='';m.value='00';setAP(box,box.dataset.ap);$(id).value='';return}
+const [H,M]=v.split(':');if(![...m.options].some(o=>o.value===M))m.add(new Option(M,M));
+h.value=String(H%12||12);m.value=M;setAP(box,H<12?'AM':'PM');$(id).value=v}
+document.querySelectorAll('.time-pick').forEach(box=>{const h=box.querySelector('.th'),m=box.querySelector('.tm'),id=box.dataset.t;
+for(let i=1;i<=12;i++)h.add(new Option(i,i));for(let i=0;i<60;i+=5)m.add(new Option(pad(i),pad(i)));setAP(box,box.dataset.ap);
+const sync=()=>{$(id).value=h.value?`${pad(h.value%12+(getAP(box)==='PM'?12:0))}:${m.value}`:'';['input','change'].forEach(t=>$(id).dispatchEvent(new Event(t)))};
+h.addEventListener('change',sync);m.addEventListener('change',sync);
+box.querySelector('.ampm').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;setAP(box,b.dataset.v);if(h.value)sync()})});
+(async()=>{try{const {data}=await api.get('/categories');data.forEach(c=>$('category').add(new Option(`${c.icon} ${c.name}`,c.name)))}catch{toast('json-server not running. Run: npm start',true);return}
+if(!EDIT)return;
+try{const {data:s}=await api.get('/skills/'+EDIT);
+document.querySelector('.form-card h2').textContent='Update your listing';document.querySelector('h1').innerHTML='Update <span class="grad-text">Your Skill</span>';$('sub').innerHTML='Save changes &nbsp;<i class="bi bi-check2"></i>';
+$('name').value=s.name||'';$('category').value=s.category||'';if(s.category==='Other'){W('otherCat').classList.remove('d-none');$('otherCat').value=s.customCategory||''}
+$('description').value=s.description||'';
+(s.days||[]).forEach(d=>sel.add(d));document.querySelectorAll('.day').forEach(x=>{x.classList.toggle('on',sel.has(x.dataset.d));x.setAttribute('aria-pressed',sel.has(x.dataset.d))});
+$('startDate').value=s.startDate||'';$('endDate').value=s.endDate||'';setTime('from',s.from);setTime('until',s.until);
+const loc=s.location||'';if([...$('location').options].some(o=>o.value===loc))$('location').value=loc;else if(loc){$('location').value='Others';W('otherLoc').classList.remove('d-none');$('otherLoc').value=loc}
+$('contact').value=s.contact||'';
+const ph=[s.image,...(s.photos||[])].filter(x=>/^https?:/.test(x||''));if(ph.length){$('usePhoto').checked=true;W('photoUrl').classList.remove('d-none');$('photoUrl').value=ph.join('\n')}
+if(s.personImage){$('usePerson').checked=true;W('personUrl').classList.remove('d-none');$('personUrl').value=s.personImage}
+if(!s.days||!s.from)toast('Please re-select your days and timings, then save.');
+$('cc').textContent=$('description').value.length+'/180';prev()}catch{toast('Could not load this listing',true)}})();
+const t12=v=>{if(!v)return'';let[h,m]=v.split(':').map(Number);return `${h%12||12}:${String(m).padStart(2,'0')} ${h<12?'AM':'PM'}`};
+const imgOk=v=>{try{if(/['"<>\s]/.test(v)||v.length>500)return false;const u=new URL(v);return /^https?:$/.test(u.protocol)&&(/\.(jpe?g|png|webp|gif|avif)$/i.test(u.pathname)||/(unsplash|pexels|imgur|cloudinary|githubusercontent)\./i.test(u.hostname))}catch{return false}};
+const val={
+name:v=>!v?'Full name is required':/\d/.test(v)?'Numbers like 1 or -1 are not allowed in the name':!/^[A-Za-z][A-Za-z .'-]*$/.test(v)?'Use letters only (no symbols)':v.replace(/[^A-Za-z]/g,'').length<3?'Name must have at least 3 letters':'',
+category:v=>v?'':'Please select a category',
+otherCat:v=>$('category').value!=='Other'?'':!v?'Please type your skill type':/\d/.test(v)?'Skill type cannot contain numbers':!/^[A-Za-z][A-Za-z &'-]{2,29}$/.test(v)?'Enter a valid skill type (letters only, 3+ characters)':'',
+description:v=>!v?'Description is required':v.length<20?'Write at least 20 characters':'',
+days:()=>sel.size?'':'Pick at least one day',
+startDate:v=>!v?'Choose a start date from the calendar':(!EDIT&&v<TD)?'Start date cannot be in the past':'',
+endDate:v=>!v?'Choose an end date from the calendar':(!EDIT&&v<TD)?'End date cannot be in the past':($('startDate').value&&v<$('startDate').value)?'End date must be on or after the start date':'',
+from:v=>v?'':'Start time is required',
+until:v=>!v?'End time is required':$('from').value&&v<=$('from').value?'End time must be after start time':'',
+location:v=>v?'':'Please select your area',
+otherLoc:v=>$('location').value!=='Others'?'':!v?'Please type your area':/\d/.test(v)?'Area cannot contain numbers like 1 or -1':!/^[A-Za-z][A-Za-z .,'-]{2,39}$/.test(v)?'Enter a valid area name (letters only, 3+ characters)':'',
+photoUrl:v=>{if(!$('usePhoto').checked)return'';if(!v)return'Paste an image link or untick the box';const L=v.split(/\n+/).map(x=>x.trim()).filter(Boolean);if(L.length>4)return'Maximum 4 image links';for(const u of L){if(!/^https?:\/\//i.test(u))return'Each link must start with http:// or https://';if(!imgOk(u))return'Invalid image link: use a direct picture URL (.jpg, .png, .webp)'}return''},
+personUrl:v=>!$('usePerson').checked?'':!v?'Paste your photo link or untick the box':!/^https?:\/\//i.test(v)?'Link must start with http:// or https://':!imgOk(v)?'Invalid image link: use a direct picture URL (.jpg, .png, .webp)':'',
+contact:v=>!v?'Contact number is required':!/^\d+$/.test(v)?'Digits only: values like 1 or -1 are not allowed':v.length!==10?'Enter all 10 digits':!/^[6-9]/.test(v)?'Mobile number must start with 6, 7, 8 or 9':/^(\d)\1{9}$/.test(v)?'Enter a real mobile number':''};
+const K=Object.keys(val),get=k=>k==='days'?'':$(k).value.trim();
+function check(k){const m=val[k](get(k)),w=W(k);w.classList.toggle('has-err',!!m);w.querySelector('.err-t').textContent=m;return !m}
+const urls=()=>$('usePhoto').checked?$('photoUrl').value.split(/\n+/).map(x=>x.trim()).filter(Boolean).filter(imgOk):[];
+const personImg=()=>$('usePerson').checked&&imgOk($('personUrl').value.trim())?$('personUrl').value.trim():'';
+const lines=v=>v.split(/\n+/).map(x=>x.trim()).filter(Boolean);
+const catName=()=>$('category').value==='Other'?$('otherCat').value.trim():$('category').value;
+const place=()=>$('location').value==='Others'?$('otherLoc').value.trim():$('location').value;
+const avail=()=>`${DAYS.filter(d=>sel.has(d)).join(', ')} · ${t12($('from').value)} – ${t12($('until').value)}`;
+function prev(){const g=k=>$(k).value.trim();
+const s={id:0,rating:0,name:g('name')||'Your Name',category:g('category')||'Creative',title:(catName()||'Your skill')+' services',description:g('description')||'Your description will appear here…',availability:sel.size&&g('from')&&g('until')?avail():'Your days & timings',location:place()||'Your area',contact:g('contact')||'XXXXXXXXXX',startDate:g('startDate'),endDate:g('endDate'),photos:urls().slice(1),image:urls()[0]||'',personImage:personImg()};
+$('pv').innerHTML=cardHTML(s).replace('col-sm-6 col-lg-4 col-xl-3 reveal','col-12 show');$('cc').textContent=g('description').length+'/180'}
+$('days').addEventListener('click',e=>{const b=e.target.closest('.day');if(!b)return;const d=b.dataset.d;sel.has(d)?sel.delete(d):sel.add(d);b.classList.toggle('on',sel.has(d));b.setAttribute('aria-pressed',sel.has(d));check('days');prev()});
+K.filter(k=>k!=='days').forEach(k=>{$(k).addEventListener('input',()=>{if(k==='from'&&$('until').value)check('until');if(k==='startDate'){$('endDate').min=$('startDate').value||TD;if($('endDate').value)check('endDate')}prev()});$(k).addEventListener('blur',()=>check(k));$(k).addEventListener('change',()=>{check(k);prev()})});
+$('category').addEventListener('change',()=>{const o=$('category').value==='Other';W('otherCat').classList.toggle('d-none',!o);if(!o){$('otherCat').value='';W('otherCat').classList.remove('has-err')}prev()});
+$('location').addEventListener('change',()=>{const o=$('location').value==='Others';W('otherLoc').classList.toggle('d-none',!o);if(!o){$('otherLoc').value='';W('otherLoc').classList.remove('has-err')}prev()});
+$('usePerson').addEventListener('change',()=>{const o=$('usePerson').checked;W('personUrl').classList.toggle('d-none',!o);if(!o){$('personUrl').value='';W('personUrl').classList.remove('has-err')}prev()});
+$('usePhoto').addEventListener('change',()=>{const o=$('usePhoto').checked;W('photoUrl').classList.toggle('d-none',!o);if(!o){$('photoUrl').value='';W('photoUrl').classList.remove('has-err')}prev()});
+prev();
+$('f').addEventListener('submit',async e=>{e.preventDefault();
+const bad=K.filter(k=>!check(k));
+if(bad.length){toast('Please fix the highlighted fields',true);W(bad[0]).scrollIntoView({behavior:'smooth',block:'center'});return}
+const b=$('sub');b.disabled=true;b.textContent=EDIT?'Saving…':'Publishing…';
+try{const dys=DAYS.filter(d=>sel.has(d)),first=$('name').value.trim().split(' ')[0];
+const d={name:$('name').value.trim(),category:$('category').value,customCategory:$('category').value==='Other'?$('otherCat').value.trim():'',description:$('description').value.trim(),
+days:dys,startDate:$('startDate').value,endDate:$('endDate').value,from:$('from').value,until:$('until').value,availability:avail(),location:place(),contact:$('contact').value,
+photos:urls().slice(1),image:urls()[0]||'',personImage:personImg(),rating:0,reviews:[],featured:false,createdAt:new Date().toISOString()};
+if(!EDIT)Object.assign(d,{title:catName()+' services by '+first,about:d.description,content:[],experience:0});
+if(EDIT){['rating','reviews','featured','createdAt'].forEach(k=>delete d[k]);d.updatedAt=new Date().toISOString();await api.patch('/skills/'+EDIT,d);toast('Listing updated!');setTimeout(()=>location.href='skill.html?id='+EDIT,900);return}
+await api.post('/skills',d);toast('Your skill has been listed!');alert('Your skill has been listed!');
+$('f').reset();setTime('from');setTime('until');sel.clear();document.querySelectorAll('.day').forEach(x=>x.classList.remove('on'));document.querySelectorAll('.has-err').forEach(x=>x.classList.remove('has-err'));W('otherLoc').classList.add('d-none');W('otherCat').classList.add('d-none');W('photoUrl').classList.add('d-none');W('personUrl').classList.add('d-none');prev();
+setTimeout(()=>location.href='skills.html',1200)}
+catch(err){toast('Could not save. Is json-server running?',true)}finally{b.disabled=false;b.innerHTML=EDIT?'Save changes &nbsp;<i class="bi bi-check2"></i>':'Publish my skill &nbsp;<i class="bi bi-arrow-up-right"></i>'}});
+</script></body></html>

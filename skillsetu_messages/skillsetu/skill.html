@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="en" data-bs-theme="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Skill Details · SkillSetu</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"><link href="css/style.css" rel="stylesheet">
+<style>
+.gal-main{width:100%;height:380px;object-fit:cover;border-radius:20px;border:1px solid var(--bd)}
+.gal-thumbs{display:flex;gap:.6rem;margin-top:.7rem;flex-wrap:wrap}
+.gal-thumbs img{width:86px;height:64px;object-fit:cover;border-radius:12px;border:2px solid transparent;cursor:pointer;opacity:.7;transition:.2s}
+.gal-thumbs img.on,.gal-thumbs img:hover{opacity:1;border-color:var(--v)}
+.avatar-lg{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid var(--v)}
+.info-list li{margin-bottom:.45rem}.info-list i{margin-right:.5rem;color:var(--v)}
+.gal-wrap{position:relative}
+.gal-nav{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:1px solid var(--bd);background:rgba(7,7,13,.7);color:#fff;backdrop-filter:blur(6px)}
+.gal-nav:hover{border-color:var(--p)}.gal-nav.l{left:12px}.gal-nav.r{right:12px}
+.gal-count{position:absolute;right:14px;bottom:14px;background:rgba(7,7,13,.75);border:1px solid var(--bd);border-radius:50px;padding:.2rem .7rem;font-size:.78rem}
+.prov{display:flex;align-items:center;gap:1rem}
+.avatar-xl{width:108px;height:108px;border-radius:50%;object-fit:cover;border:3px solid var(--v);box-shadow:0 0 0 6px rgba(139,92,246,.18)}
+.upd-tag{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;color:#c4a8ff;border:1px solid var(--bd);border-radius:50px;padding:.2rem .7rem;background:rgba(139,92,246,.12)}
+#um .modal-content{background:var(--bg2)}
+#um textarea{resize:vertical}
+.hint{font-size:.74rem;color:#8a8aa3;margin-top:.25rem}
+@media(max-width:576px){.gal-main{height:260px}.avatar-xl{width:84px;height:84px}}
+</style></head><body>
+<main><div class="page-head"><div class="container"><span class="eyebrow"><a href="skills.html" class="text-decoration-none"><i class="bi bi-arrow-left"></i> Browse skills</a></span><h1 id="pt">Skill <span class="grad-text">Details</span></h1></div></div>
+<section class="container pt-4" id="root"><div class="skeleton" style="height:380px"></div></section></main>
+<div class="modal fade" id="um" tabindex="-1" aria-labelledby="umt" aria-hidden="true"><div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable"><div class="modal-content"><div class="modal-header border-secondary"><h5 class="modal-title" id="umt">Update listing</h5><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body" id="umb"></div></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="https://cdn.jsdelivr.net/npm/axios@1.7.2/dist/axios.min.js"></script><script src="js/app.js"></script>
+<script>
+layout('skills.html');
+const $=id=>document.getElementById(id),ID=+new URLSearchParams(location.search).get('id');let S=null;
+async function load(){
+try{const {data}=await api.get('/skills/'+ID);S=data;show()}
+catch(e){$('root').innerHTML=e.response&&e.response.status===404?'<div class="glass p-5 text-center"><h4>Listing not found 😕</h4><a class="btn btn-grad mt-3" href="skills.html">Back to Browse Skills</a></div>':'<div class="glass p-4 text-danger">Cannot reach json-server. Run <code>npm start</code> in the project folder.</div>'}}
+function show(){const s=S,rv=s.reviews||[],ct=s.content||[],r=+s.rating||0,wa='91'+String(s.contact).replace(/\D/g,'').slice(-10),on=favs().includes(s.id);
+document.title=(s.title||s.category)+' · SkillSetu';
+const cat=s.category==='Other'&&s.customCategory?s.customCategory:s.category;
+const list=[...new Set([s.image,...(s.photos||[]),...(REMOTE[s.category]||[])].filter(Boolean).map(uimg))];
+$('root').innerHTML=`<div class="row g-4">
+<div class="col-lg-7"><div class="gal-wrap"><img id="gm" class="gal-main" alt="${esc(s.title||cat)}" src="${list[0]||art(s.category)}" onerror="gmFail()"><button class="gal-nav l" aria-label="Previous photo" onclick="step(-1)"><i class="bi bi-chevron-left"></i></button><button class="gal-nav r" aria-label="Next photo" onclick="step(1)"><i class="bi bi-chevron-right"></i></button><span class="gal-count" id="gc">1 / ${list.length}</span></div>
+<div class="gal-thumbs" id="gt">${list.map((u,i)=>`<img class="${i?'':'on'}" src="${u}" alt="Skill photo ${i+1}" onerror="this.remove()" data-u="${u}">`).join('')}</div>
+<div class="glass p-4 mt-4"><h4 class="mb-3">About this skill</h4><p class="meta">${esc(s.description)}</p>${s.about&&s.about!==s.description?`<p class="meta">${esc(s.about)}</p>`:''}</div>
+<div class="glass p-4 mt-4"><h4 class="mb-3">Skill content</h4>${ct.length?`<ul class="list-unstyled tick mb-0">${ct.map(x=>`<li><i class="bi bi-check-circle-fill"></i>${esc(x)}</li>`).join('')}</ul>`:'<p class="meta mb-0">No content added yet. Use <b>Update listing</b> to add what you teach/offer.</p>'}</div>
+<div class="glass p-4 mt-4" id="rvbox"><h4 class="mb-3">Reviews (${rv.length})</h4>${rv.length?rv.map(x=>`<div class="rv"><div class="d-flex justify-content-between"><strong>${esc(x.name)}</strong><span class="stars small">${stars(x.rating)}</span></div><div class="meta">${esc(x.text)}</div>${x.date?`<small class="meta">${fd(x.date)}</small>`:''}</div>`).join(''):'<p class="meta">No reviews yet. Be the first!</p>'}
+<div class="rv mt-3"><h6>Write a review</h6><div class="row g-2"><div class="col-6"><input id="rn" class="form-control" maxlength="30" placeholder="Your name" aria-label="Your name"></div><div class="col-12"><h6 class="mt-2 mb-2">Rating</h6><div class="rate-btns" role="group" aria-label="Rating"><button type="button" class="day" aria-pressed="false" aria-label="1 star" onclick="rate(1)">1 ★</button><button type="button" class="day" aria-pressed="false" aria-label="2 stars" onclick="rate(2)">2 ★</button><button type="button" class="day" aria-pressed="false" aria-label="3 stars" onclick="rate(3)">3 ★</button><button type="button" class="day" aria-pressed="false" aria-label="4 stars" onclick="rate(4)">4 ★</button><button type="button" class="day" aria-pressed="false" aria-label="5 stars" onclick="rate(5)">5 ★</button></div><input id="rs" type="hidden"></div>
+<div class="col-12"><textarea id="rt" rows="2" maxlength="160" class="form-control" placeholder="Share your experience" aria-label="Review"></textarea></div><div class="col-12"><button class="btn btn-grad btn-sm" onclick="addReview()">Submit review</button></div></div></div></div></div>
+<div class="col-lg-5"><div class="glass p-4" style="position:sticky;top:90px">
+<span class="chip active">${ICONS[s.category]||'✨'} ${esc(cat)}</span>
+<h2 class="h4 mt-3">${esc(s.title||cat)}</h2>
+<div class="prov my-3"><img class="avatar-xl" alt="${esc(s.name)}" src="${esc(avatarUrl(s))}" onerror="this.onerror=null;this.src=FALLBACK"><div><strong class="fs-5">${esc(s.name)}</strong><div class="meta">${s.experience?s.experience+'+ yrs experience':'Local skill provider'}</div><div class="stars">${stars(r)} <span class="meta">${r||'New'} (${rv.length} review${rv.length!==1?'s':''})</span></div>${s.updatedAt?`<span class="upd-tag mt-2"><i class="bi bi-arrow-repeat"></i>Updated ${fd(s.updatedAt.slice(0,10))}</span>`:''}</div></div>
+<ul class="list-unstyled meta info-list mb-3"><li><i class="bi bi-calendar-event"></i><b>Starts:</b> ${fd(s.startDate)||'—'} &nbsp; <b>Ends:</b> ${fd(s.endDate)||'—'}</li><li><i class="bi bi-clock"></i>${esc(s.availability)}</li><li><i class="bi bi-geo-alt"></i>${esc(s.location)}</li><li><i class="bi bi-telephone"></i>${esc(s.contact)}</li></ul>
+<div class="d-flex flex-wrap gap-2"><a class="btn btn-grad" href="tel:${esc(s.contact)}"><i class="bi bi-telephone"></i> Call</a><a class="btn btn-ghost" target="_blank" rel="noopener" href="https://wa.me/${wa}"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+<button class="btn btn-ghost" aria-label="Copy number" onclick="navigator.clipboard.writeText('${esc(s.contact)}');toast('Number copied')"><i class="bi bi-clipboard"></i></button>
+<button class="btn btn-ghost" id="fv" aria-label="Save listing" onclick="fav()"><i class="bi bi-heart${on?'-fill':''}"></i></button></div>
+<hr class="border-secondary my-3"><div class="d-flex flex-wrap gap-2"><button class="btn btn-grad" onclick="openUpdate()"><i class="bi bi-pencil-square"></i> Update listing</button>${!s.sample?`<button class="btn btn-outline-danger" onclick="del()"><i class="bi bi-trash"></i> Delete</button>`:''}</div>
+</div></div></div>`;
+$('pt').innerHTML=esc(s.name)+' <span class="grad-text">· '+esc(cat)+'</span>';
+$('gt').addEventListener('click',e=>{const t=e.target.closest('img');if(t)pick(t)})}
+function thumbs(){return [...document.querySelectorAll('#gt img')]}
+function pick(t){$('gm').src=t.dataset.u;const T=thumbs();T.forEach(x=>x.classList.toggle('on',x===t));$('gc').textContent=(T.indexOf(t)+1)+' / '+T.length}
+function step(d){const T=thumbs();if(!T.length)return;const i=T.findIndex(x=>x.classList.contains('on'));pick(T[(i+d+T.length)%T.length])}
+function gmFail(){const m=$('gm'),n=document.querySelector('#gt img:not(.on)');if(n){pick(n)}else{m.onerror=null;m.src=art(S.category)}}
+
+const urlsOf=s=>[s.image,...(s.photos||[])].filter(x=>/^https?:/.test(x||''));
+function openUpdate(){const s=S;
+$('umb').innerHTML=`<div class="row g-3">
+<div class="col-12"><label class="form-label" for="u_title">Skill title</label><input id="u_title" class="form-control" maxlength="80" value="${esc(s.title||'')}"><div class="err-t" id="e_title"></div></div>
+<div class="col-12"><label class="form-label" for="u_desc">Short description</label><textarea id="u_desc" rows="2" maxlength="200" class="form-control">${esc(s.description||'')}</textarea><div class="err-t" id="e_desc"></div></div>
+<div class="col-12"><label class="form-label" for="u_about">About (longer story)</label><textarea id="u_about" rows="3" maxlength="500" class="form-control">${esc(s.about||'')}</textarea></div>
+<div class="col-12"><label class="form-label" for="u_content">Skill content <span class="meta">(one point per line)</span></label><textarea id="u_content" rows="5" class="form-control">${esc((s.content||[]).join('\n'))}</textarea></div>
+<div class="col-md-6"><label class="form-label" for="u_av">Availability</label><input id="u_av" class="form-control" maxlength="60" value="${esc(s.availability||'')}"></div>
+<div class="col-md-6"><label class="form-label" for="u_loc">Location</label><input id="u_loc" class="form-control" maxlength="60" value="${esc(s.location||'')}"><div class="err-t" id="e_loc"></div></div>
+<div class="col-md-4"><label class="form-label" for="u_ph">Contact number</label><input id="u_ph" class="form-control" inputmode="numeric" maxlength="10" value="${esc(s.contact||'')}"><div class="err-t" id="e_ph"></div></div>
+<div class="col-md-4"><label class="form-label" for="u_sd">Starts</label><input id="u_sd" type="date" class="form-control" value="${esc(s.startDate||'')}"></div>
+<div class="col-md-4"><label class="form-label" for="u_ed">Ends</label><input id="u_ed" type="date" class="form-control" value="${esc(s.endDate||'')}"><div class="err-t" id="e_ed"></div></div>
+<div class="col-12"><label class="form-label" for="u_photos">Skill / work photos <span class="meta">(image links, one per line, max 4)</span></label><textarea id="u_photos" rows="3" class="form-control" placeholder="https://…jpg">${esc(urlsOf(s).join('\n'))}</textarea><div class="hint">Leave empty to keep the default photos for this category.</div><div class="err-t" id="e_photos"></div></div>
+<div class="col-12"><label class="form-label" for="u_pimg">Provider photo <span class="meta">(image link)</span></label><input id="u_pimg" class="form-control" placeholder="https://…jpg" value="${esc(s.personImage||'')}"><div class="err-t" id="e_pimg"></div></div>
+</div><div class="d-flex justify-content-end gap-2 mt-4"><button class="btn btn-ghost" data-bs-dismiss="modal">Cancel</button><button class="btn btn-grad" id="usave" onclick="saveUpdate()">Save changes</button></div>`;
+bootstrap.Modal.getOrCreateInstance($('um')).show()}
+function bad(id,msg){const e=$('e_'+id);if(!e)return;e.textContent=msg||'';e.parentElement.classList.toggle('has-err',!!msg)}
+async function saveUpdate(){
+const v=id=>$(id).value.trim(),title=v('u_title'),desc=v('u_desc'),loc=v('u_loc'),ph=v('u_ph'),sd=v('u_sd'),ed=v('u_ed');
+const photos=v('u_photos').split(/\n+/).map(x=>x.trim()).filter(Boolean),pimg=v('u_pimg'),isU=u=>/^https?:\/\/\S+$/i.test(u);
+let ok=true;const chk=(id,m)=>{bad(id,m);if(m)ok=false};
+chk('title',title.length<3?'Enter a title (at least 3 characters)':'');
+chk('desc',desc.length<10?'Write at least 10 characters':'');
+chk('loc',loc.length<2?'Enter your area':'');
+chk('ph',/^[6-9]\d{9}$/.test(ph)?'':'Enter a valid 10-digit mobile number');
+chk('ed',sd&&ed&&ed<sd?'End date must be after the start date':'');
+chk('photos',photos.length>4?'Maximum 4 image links':photos.some(u=>!isU(u))?'Each link must start with http:// or https://':'');
+chk('pimg',pimg&&!isU(pimg)?'Link must start with http:// or https://':'');
+if(!ok)return;
+const patch={title,description:desc,about:v('u_about'),content:v('u_content').split(/\n+/).map(x=>x.trim()).filter(Boolean),availability:v('u_av'),location:loc,contact:ph,startDate:sd,endDate:ed,image:photos[0]||'',photos:photos.slice(1),personImage:pimg,updatedAt:new Date().toISOString()};
+const b=$('usave');b.disabled=true;
+try{const {data}=await api.patch('/skills/'+ID,patch);S=data;bootstrap.Modal.getInstance($('um')).hide();show();toast('Listing updated')}
+catch{toast('Could not save changes. Is json-server running?',true);b.disabled=false}}
+function fav(){const o=toggleFav(S.id);$('fv').innerHTML=`<i class="bi bi-heart${o?'-fill':''}"></i>`;toast(o?'Saved':'Removed from saved')}
+function rate(n){$('rs').value=n;document.querySelectorAll('.rate-btns button').forEach((b,i)=>{b.classList.toggle('on',i+1===n);b.setAttribute('aria-pressed',i+1===n)})}
+async function addReview(){const n=$('rn').value.trim(),t=$('rt').value.trim(),st=+$('rs').value;
+if(!/^[A-Za-z][A-Za-z .'-]{1,29}$/.test(n)){toast('Enter a valid name (letters only, no numbers like 1 or -1)',true);return}
+if(!st){toast('Please choose a star rating',true);return}if(t.length<5){toast('Write at least 5 characters',true);return}
+const reviews=[{name:n,rating:st,text:t,date:new Date().toISOString().slice(0,10)},...(S.reviews||[])],rating=+(reviews.reduce((a,b)=>a+b.rating,0)/reviews.length).toFixed(1);
+try{await api.patch('/skills/'+ID,{reviews,rating});Object.assign(S,{reviews,rating});show();toast('Thanks for your review!');$('rvbox').scrollIntoView({behavior:'smooth'})}catch{toast('Could not save review',true)}}
+async function del(){if(!confirm('Delete this listing?'))return;try{await api.delete('/skills/'+ID);toast('Listing deleted');setTimeout(()=>location.href='skills.html',800)}catch{toast('Delete failed',true)}}
+load();
+</script></body></html>
